@@ -13,7 +13,7 @@ public class UserTest {
         String userName = "Clemens";
         String passWord = "ABCD";
         User user = new User(userName, passWord);
-        String actual = user.getUserName() + "s";
+        String actual = user.getUserName();
         String expected = userName;
         assertEquals(expected,actual);
     }
@@ -24,7 +24,7 @@ public class UserTest {
         String userName = "Clemens";
         String passWord = "ABCD";
         User user = new User(userName, passWord);
-        String actual = user.getPassWord() + "E";
+        String actual = user.getPassWord();
         String expected = passWord;
         assertEquals(expected,actual);
     }
@@ -38,7 +38,7 @@ public class UserTest {
 
         user.setUserName("Ryuma");
         String actual = user.getUserName();
-        String expected = "Ryumas";
+        String expected = "Ryuma";
         assertEquals(expected,actual);
     }
 }
